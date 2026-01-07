@@ -33,3 +33,8 @@
 .work_with_us_container {
   padding: 174px 0 200px 0;
 }
+
+.purple_flower_image {
+  display: flex;
+  justify-content: center;
+}

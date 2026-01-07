@@ -1,0 +1,72 @@
+.head {
+    text-align: start;
+    padding: 40px 0 40px 0;
+}
+
+/* .main {
+    display: flex;
+    border: 1px solid black;
+    width: 98vw;
+    justify-content: space-between;
+} */
+
+.gallery_container {
+    display: grid;
+    /* grid-template-rows: repeat(3, 1fr);
+    grid-template-columns: repeat(3, 1fr); */
+    grid-template-areas: 'pic1 pic2 pic3'
+                         'pic4 pic5 pic6'
+                         'pic7 pic8 pic9';
+    gap: 20px;
+}
+
+.gallery_container img {
+    width: 100%;
+}
+
+.pic1 {
+    grid-area: pic1
+}
+
+.pic2 {
+    grid-area: pic2
+}
+
+.pic3 {
+    grid-area: pic3
+}
+
+.pic4 {
+    grid-area: pic4
+}
+
+.pic5 {
+    grid-area: pic5
+}
+
+.pic6 {
+    grid-area: pic6
+}
+
+.pic7 {
+    grid-area: pic7
+}
+
+.pic8 {
+    grid-area: pic8
+}
+
+.pic9 {
+    grid-area: pic9
+}
+
+@media screen and (max-width: 799px) {
+    .gallery_container {
+        grid-template-areas: 'pic1 pic2'
+                             'pic3 pic4'
+                             'pic5 pic6'
+                             'pic7 pic8'
+                             'pic9'
+
+    }
+}

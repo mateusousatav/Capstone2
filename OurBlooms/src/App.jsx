@@ -2,6 +2,9 @@ import './App.css'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Footer from './components/Footer'
+import Gallery from './pages/Gallery'
+
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
 
 import img1 from './assets/carousel_images/Image-1.png'
 import img2 from './assets/carousel_images/Image-2.png'
@@ -21,6 +24,12 @@ function App() {
 
   return (
     <div>
+      <BrowserRouter>
+        <Routes>
+          <Route path='/gallery' element={ <Gallery /> } />
+        </Routes>
+      </BrowserRouter>
+      
       <Navbar />
       <Hero />
 
@@ -69,14 +78,14 @@ function App() {
           <hr />
         </div>
 
-        <picture>
+        <picture className="purple_flower_image">
           <source media="(min-width: 1200px)" srcSet={purple_flower1} />
           <source media="(min-width: 800px)" srcSet={purple_flower2} />
           <img src={purple_flower3} />
         </picture>
 
         <div className="work_with_us_container">
-          <p className="caption1">Work with us</p>
+          <p className="caption1">WORK WITH US</p>
           <p className="heading2">Discover how we can add a touch of natural beauty to your next event.</p>
           <button className="button_danger">· Work With Us</button>
         </div>
