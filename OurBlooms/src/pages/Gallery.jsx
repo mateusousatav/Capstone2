@@ -1,7 +1,6 @@
-import Navbar from '../components/Navbar'
-import Footer from '../components/Footer'
-
 import styles from '../styles/Gallery.module.css'
+import Services from '../components/Services'
+import WorkWithUs from '../components/WorkWithUs'
 
 // Images
 import g1 from '../assets/gallery/Image.png'
@@ -18,7 +17,6 @@ function Gallery() {
 
     return(
         <div>
-            <Navbar />
             <div className={styles.head}>
                 <p className="heading1">GALLERY</p>
             </div>
@@ -26,6 +24,7 @@ function Gallery() {
             <div className={styles.main}>
                 <div className={styles.sidebar}>
                     <p className="caption1">SEASONAL ELEMENTS</p>
+                    <hr />
                 </div>    
                 <div className={styles.gallery_container}>
                     <div className={styles.image_container}>
@@ -101,6 +100,8 @@ function Gallery() {
                     </div>
                 </div>
             </div>
+            <Services />
+            <WorkWithUs />
         </div>
     );
 }

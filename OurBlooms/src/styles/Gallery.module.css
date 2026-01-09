@@ -1,27 +1,25 @@
 .head {
     text-align: start;
-    padding: 40px 0 40px 0;
+    padding:2% 0%;
 }
 
-/* .main {
-    display: flex;
-    border: 1px solid black;
-    width: 98vw;
-    justify-content: space-between;
-} */
+.sidebar{
+    text-align: start;
+}
 
 .gallery_container {
-    display: grid;
-    /* grid-template-rows: repeat(3, 1fr);
-    grid-template-columns: repeat(3, 1fr); */
+    display:grid;
     grid-template-areas: 'pic1 pic2 pic3'
                          'pic4 pic5 pic6'
                          'pic7 pic8 pic9';
-    gap: 20px;
+    gap:20px;
+    place-items: center;
+    text-align: start;
 }
 
 .gallery_container img {
-    width: 100%;
+    width: 400px;
+    max-width: 92vw;
 }
 
 .pic1 {
@@ -60,13 +58,28 @@
     grid-area: pic9
 }
 
-@media screen and (max-width: 799px) {
-    .gallery_container {
+@media screen and (min-width:800px)and (max-width:1199px){
+    .gallery_container{
         grid-template-areas: 'pic1 pic2'
                              'pic3 pic4'
                              'pic5 pic6'
                              'pic7 pic8'
-                             'pic9'
+                             'pic9';
+    }
+}
 
+@media screen and (max-width:799px){
+    .gallery_container{
+        grid-template-areas: 'pic1' 
+                             'pic2'
+                             'pic3' 
+                             'pic4'
+                             'pic5'
+                             'pic6'
+                             'pic7' 
+                             'pic8'
+                             'pic9';
+        place-items: center;
+        grid-template-columns: 1fr; /* Ensure only one column */
     }
 }
