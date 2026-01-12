@@ -14,6 +14,7 @@
 .author_information {
     display: flex;
     gap: 50px;
+    
 }
 
 .honor_container {
@@ -48,6 +49,14 @@
         gap: 20px;
         align-items: center;
     }
+    .author_information {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about_main {
+        font-size: 1px;
+    }
 }
 
 @media screen and (max-width: 800px) {
@@ -65,9 +74,9 @@
         width: 500px;
     }
 
-    /* .center_text {
+    .center_text {
         text-align: center;
-    } */
+    }
 
     picture {
         display: flex;

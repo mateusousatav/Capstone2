@@ -11,9 +11,10 @@ function App() {
 
   return (
     <div>
-      <Navbar />
+      
       
       <BrowserRouter>
+      <Navbar />
         <Routes>
           <Route path='/' element={<Home />} />
           <Route path='/gallery' element={ <Gallery /> } />
